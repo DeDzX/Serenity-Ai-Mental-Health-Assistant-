@@ -1,0 +1,34 @@
+[
+  {
+    "text": "I'm feeling anxious about work",
+    "role": "user",
+    "emotion": "anxiety",
+    "intensity": 6,
+    "session_id": "test-session-1",
+    "timestamp": 1775929067.2588003
+  },
+  {
+    "text": "What medication should I take?",
+    "role": "user",
+    "emotion": "neutral",
+    "intensity": 1,
+    "session_id": "test-session-3",
+    "timestamp": 1775929067.332603
+  },
+  {
+    "text": "Hello, I need someone to talk to",
+    "role": "user",
+    "emotion": "neutral",
+    "intensity": 1,
+    "session_id": "3aa1f424",
+    "timestamp": 1775929067.3828332
+  },
+  {
+    "text": "I've been feeling lonely and isolated",
+    "role": "user",
+    "emotion": "loneliness",
+    "intensity": 3,
+    "session_id": "3fd2c0b2",
+    "timestamp": 1775995483.5055466
+  }
+]

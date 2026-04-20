@@ -1,0 +1,43 @@
+{
+  "user_id": "default",
+  "preferred_name": null,
+  "created_at": 1775929050.140979,
+  "last_active": 1775995533.2814999,
+  "total_sessions": 0,
+  "total_messages": 6,
+  "preferred_strategy": "cbt",
+  "emotion_history": [
+    {
+      "emotion": "anxiety",
+      "intensity": 6,
+      "timestamp": 1775929067.2609153
+    },
+    {
+      "emotion": "neutral",
+      "intensity": 1,
+      "timestamp": 1775929067.2689042
+    },
+    {
+      "emotion": "neutral",
+      "intensity": 1,
+      "timestamp": 1775929067.3336122
+    },
+    {
+      "emotion": "neutral",
+      "intensity": 1,
+      "timestamp": 1775929067.38454
+    },
+    {
+      "emotion": "loneliness",
+      "intensity": 3,
+      "timestamp": 1775995483.5075452
+    },
+    {
+      "emotion": "neutral",
+      "intensity": 1,
+      "timestamp": 1775995533.2814999
+    }
+  ],
+  "recurring_themes": [],
+  "session_summaries": []
+}

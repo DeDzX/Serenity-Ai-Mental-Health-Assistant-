@@ -1,0 +1,32 @@
+# =============================================================
+# Adaptive Mental Health AI Assistant - Dependencies
+# =============================================================
+
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# HTTP client for LLM API calls
+httpx==0.28.1
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Embeddings for long-term memory
+sentence-transformers==3.3.1
+
+# Vector database
+faiss-cpu==1.9.0.post1
+
+# Sentiment / emotion analysis
+textblob==0.18.0.post0
+
+# Data validation
+pydantic==2.10.4
+
+# Utilities
+numpy==2.2.1
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.0
